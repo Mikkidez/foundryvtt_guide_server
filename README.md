@@ -657,9 +657,9 @@ sudo apt update
 
 Как видим, репозиторий Angie уже добавился в основной список, по которому система проверяет наличие обновлений различных пакетов. Устанавливаем сам Angie:
 ```
- sudo apt install angie
+sudo apt install angie
 ```
-<img width="974" height="718" alt="image" src="https://github.com/user-attachments/assets/8307a5ec-183e-447c-8b45-3f05394fc47d" />
+<img width="965" height="725" alt="image" src="https://github.com/user-attachments/assets/6e21b3c4-4ae0-4faf-8d95-9ff2d6c6b5d6" />
 
 Всё отлично, Angie успешно установился. Переходим к следующему шагу.
 
