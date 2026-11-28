@@ -275,17 +275,17 @@ cd foundryvtt
 
 Нам понадобится команда `wget -O FoundryVTT-Node-14.371.zip LINK` , где вместо `LINK` нужно вставить ссылку загрузки, которая копируется в буфер обмена после нажатия на кнопку `Timed URL` на скрине выше. В моем случае получается так `wget -O FoundryVTT-Node-14.371.zip https://r2.foundryvtt.com/releases/14.371/FoundryVTT-Node-14.371.zip?verify=7423526751-SdNkRbIhJK3XdRdTf9T02nP1mv%7B%2B7eNjmn9uSJVRYIM%3D`
 
-<img width="2526" height="255" alt="image" src="https://github.com/user-attachments/assets/ad59bd54-4e54-4edf-b737-dd15fe866a19" />
+<img width="2528" height="255" alt="image" src="https://github.com/user-attachments/assets/d4b00612-a93f-4df6-b467-abd5ec54e73a" />
 
 И нажимаем `Enter`. У нас скачается нужный нам архив прямо в папку `foundryvtt`. Давайте в этом убедимся, для этого находясь по прежнему в папке `foundryvtt` введем команду:
 ```
 ls
 ```
-<img width="271" height="87" alt="image" src="https://github.com/user-attachments/assets/e9e75d04-3d6e-449e-b51f-bb5ea5df63f1" />
+<img width="272" height="81" alt="image" src="https://github.com/user-attachments/assets/22f4487c-ab94-4f3e-bf67-58b7243873be" />
 
 Как видим, в папке `foundryvtt` сейчас находится только нужный нам архив, который мы только что загрузили. Теперь нам надо его распаковать в эту же папку. Для этого используем команду:
 ```
-unzip FoundryVTT-Node-14.370.zip
+unzip FoundryVTT-Node-14.371.zip
 ```
 <img width="1920" height="956" alt="image" src="https://github.com/user-attachments/assets/5560957c-1498-4c79-a6d5-cf437fff175e" />
 
