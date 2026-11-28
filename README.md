@@ -293,17 +293,17 @@ unzip FoundryVTT-Node-14.371.zip
 ```
 ls
 ```
-<img width="1319" height="76" alt="image" src="https://github.com/user-attachments/assets/f8ea3e75-1698-451f-8eaf-181f9c8866f9" />
+<img width="1320" height="76" alt="image" src="https://github.com/user-attachments/assets/3e808f48-14f0-4a3a-a67a-7168d0859d66" />
 
 Как видим, все хорошо. Помимо архива, теперь в папке `foundryvtt` лежат все необходимые файлы нашего игрового стола. Теперь сам архив можно удалить, чтобы он не занимал место на нашем накопителе. Используем команду:
 ```
-rm FoundryVTT-Node-14.370.zip
+rm FoundryVTT-Node-14.371.zip
 ```
 И затем снова команду:
 ```
 ls
 ```
-<img width="1102" height="93" alt="image" src="https://github.com/user-attachments/assets/d20f1425-c23f-4987-ba56-8a541467997d" />
+<img width="1110" height="97" alt="image" src="https://github.com/user-attachments/assets/ed6ed134-af5f-4d63-94f6-f432f53f82d3" />
 
 Как видим архив был успешно удалён. Собственно, FoundryVTT мы успешно установили, осталось лишь сделать его автоматически запускаемым. Для этого мы переходим к настройке, установленного выше скрипта PM2.
 
