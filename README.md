@@ -669,7 +669,7 @@ sudo apt install angie
 ```
 sudo systemctl status angie
 ```
-<img width="877" height="360" alt="image" src="https://github.com/user-attachments/assets/d37fa58c-407a-4686-a78b-a7ae487371f7" />
+<img width="842" height="367" alt="image" src="https://github.com/user-attachments/assets/cef972e8-2388-4789-83e7-d0fd28e9a9df" />
 
 Как видим из вывода команды - всё отлично, ANGIE работает и ожидает наших дальнейший указаний для него. Этим и займемся! Нам осталось лишь немного отредактировать основной конфиг самого ANGIE и создать конфиг для самого FoundryVTT. Начнём с того, что откроем этот самый основной конфиг ANGIE и посмотрим, что там в нем есть. Используем команду:
 ```
