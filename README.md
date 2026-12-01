@@ -207,9 +207,9 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh | bash
 ```
 nvm install 26
 ```
-<img width="2561" height="180" alt="image" src="https://github.com/user-attachments/assets/913155f5-c921-4afe-bcfb-26500548e921" />
+<img width="2557" height="163" alt="image" src="https://github.com/user-attachments/assets/8fcabd3a-f1b0-4401-9929-4d246216bdf4" />
 
-Как видим, автоматически устанавливается последняя на текущий момент LTS версия Node JS, а именно `26.13.1`
+Как видим, автоматически устанавливается последняя на текущий момент LTS версия Node JS, а именно `26.14.0`
 
 Кроме того, на данном этапе лучше сразу убедиться в наличии нужной библиотеки, которая очень важна для работы компонентов Node JS. В некоторых дистрибутивах Linux она включена по умолчанию, а в некоторых нет. Поэтому на упреждение используем команду:
 ```
@@ -239,9 +239,9 @@ npm install pm2 -g
 
 Как видно из скриншота, всё успешно. Теперь давайте проверим, готова ли к работе Node JS и дополнительные модули, которые мы установили для неё (тот же PM2). Вводим команду:
 ```
-nvm alias default 26.13.1
+nvm alias default 26.14.0
 ```
-<img width="363" height="72" alt="image" src="https://github.com/user-attachments/assets/1577e4b5-e4b5-49ff-a596-c78ae2453f13" />
+<img width="368" height="71" alt="image" src="https://github.com/user-attachments/assets/de7aadd1-8178-420b-9adc-f0381c7fb541" />
 
 Все отлично! Теперь переходим к установке самого FoundryVTT.
 
@@ -904,86 +904,86 @@ sudo angie -t
 
 ## Обновление версии NodeJS на уже настроенном сервере
 
-Новые версии NodeJS выходят регулярно, поэтому я всегда их обновляю. Не сказал бы, что это критично, но зачастую они внедряют различные изменения, которые положительно сказываются на производительности используемых приложений, к которым относится и наше FoundryVTT. Каких-либо проблем я из-за этого ни разу не встречал, поэтому рекомендую Вам тоже хотя бы иногда обновлять NodeJS, которая живёт на вашем сервере =) Но повторюсь еще раз, это необязательно и некритично, так что тут все остаётся на Ваше усмотрение. Тем не менее, я решил добавить эту небольшую инструкцию, чтобы желающие могли обновлять NodeJS на своих серверах. В примере я буду обновлять NodeJS на своём сервере с версии `26.2.0` до версии `26.3.0`, которая вышла буквально сегодня (01.06.2026). Данный способ работает для абсолютно любых версий NodeJS, Вам достаточно лишь менять цифры самих версий, чтобы установить именно нужную Вам лично. Итак, погнали!
+Новые версии NodeJS выходят регулярно, поэтому я всегда их обновляю. Не сказал бы, что это критично, но зачастую они внедряют различные изменения, которые положительно сказываются на производительности используемых приложений, к которым относится и наше FoundryVTT. Каких-либо проблем я из-за этого ни разу не встречал, поэтому рекомендую Вам тоже хотя бы иногда обновлять NodeJS, которая живёт на вашем сервере =) Но повторюсь еще раз, это необязательно и некритично, так что тут все остаётся на Ваше усмотрение. Тем не менее, я решил добавить эту небольшую инструкцию, чтобы желающие могли обновлять NodeJS на своих серверах. В примере я буду обновлять NodeJS на своём сервере с версии `26.13.1` до версии `26.14.0`, которая вышла буквально сегодня (30.11.2026). Данный способ работает для абсолютно любых версий NodeJS, Вам достаточно лишь менять цифры самих версий, чтобы установить именно нужную Вам лично. Итак, погнали!
 
 Первым делом, мы заходим на наш сервер. После этого, давайте проверим, какая версия NodeJS у нас установлена на данный момент. Используем команду:
 ```
 nvm ls
 ```
-<img width="338" height="381" alt="image" src="https://github.com/user-attachments/assets/95122e64-fa16-4a98-8579-37ca35bef878" />
+<img width="331" height="399" alt="image" src="https://github.com/user-attachments/assets/f983dccd-94ca-4875-bf66-90993a65541d" />
 
-Как я и говорил выше, на данный момент у меня установлена версия `26.2.0`, это прекрасно видно на скриншоте. Однако, сегодня вышла `26.3.0`! И я хочу её установить, не переустанавливая сервер с нуля. Поэтому используем уже знакомую нам команду для установки самой свежей версии NodeJS :
+Как я и говорил выше, на данный момент у меня установлена версия `26.13.1`, это прекрасно видно на скриншоте. Однако, сегодня вышла `26.14.0`! И я хочу её установить, не переустанавливая сервер с нуля. Поэтому используем уже знакомую нам команду для установки самой свежей версии NodeJS :
 ```
 nvm install 26
 ```
-<img width="1917" height="158" alt="image" src="https://github.com/user-attachments/assets/7a99f33d-6c8e-4a9e-9a3c-1156867a5c9b" />
+<img width="2557" height="163" alt="image" src="https://github.com/user-attachments/assets/5975561d-9d93-492c-b030-e7c865224a79" />
 
-Как видим, скачалась и установилась самая последняя версия `26.3.0`. Теперь давайте удалим версию, которая у нас была установлена до этого. В моём случае это `26.2.0`, в вашем может быть любая другая. Просто вводите в команду вашу старую версию, в моем случае команда будет выглядеть так:
+Как видим, скачалась и установилась самая последняя версия `26.14.0`. Теперь давайте удалим версию, которая у нас была установлена до этого. В моём случае это `26.13.1`, в вашем может быть любая другая. Просто вводите в команду вашу старую версию, в моем случае команда будет выглядеть так:
 ```
-nvm uninstall 26.2.0
+nvm uninstall 26.13.1
 ```
-<img width="324" height="70" alt="image" src="https://github.com/user-attachments/assets/9e0568be-50c7-4e8f-a0d5-2ae0430162fd" />
+<img width="332" height="72" alt="image" src="https://github.com/user-attachments/assets/f3809148-0538-436f-9884-40f5d20f6efa" />
 
 Собственно, все успешно! Теперь давайте сделаем нашу новую версию, которую мы установили, используемой сервером по умолчанию во всех процессах. Используем команду:
 ```
-nvm alias default 26.3.0
+nvm alias default 26.14.0
 ```
-<img width="361" height="67" alt="image" src="https://github.com/user-attachments/assets/c2a2de86-1351-42d7-9057-76a062960d32" />
+<img width="368" height="71" alt="image" src="https://github.com/user-attachments/assets/577e4859-3178-4aff-bbee-b27d58d3d539" />
 
 Все отлично! Давайте еще раз проверим, какая теперь версия используется нашим сервером. Повторим команду:
 ```
 nvm ls
 ```
-<img width="330" height="379" alt="image" src="https://github.com/user-attachments/assets/5eb56253-82b1-493b-a690-5b2d91b0ed1b" />
+<img width="335" height="395" alt="image" src="https://github.com/user-attachments/assets/578262a2-7d63-45e4-b8e0-61c43d0ca220" />
 
-Отлично, теперь сервер будет использовать для всех приложений версию `26.3.0`! Напоследок, еще можем сразу проверить актуальность NPM-менеджера, с помощью команды:
+Отлично, теперь сервер будет использовать для всех приложений версию `26.14.0`! Напоследок, еще можем сразу проверить актуальность NPM-менеджера, с помощью команды:
 ```
 nvm install-latest-npm
 ```
-<img width="750" height="194" alt="image" src="https://github.com/user-attachments/assets/84c8d8ff-7e54-4140-89dd-c8bea34bc5b8" />
+<img width="746" height="141" alt="image" src="https://github.com/user-attachments/assets/3689ec56-995d-4e16-b1ad-237234e8fccc" />
 
 Отлично, теперь точно установлено все самое свежее! Смело отправляем сервер на перезагрузку:
 ```
 sudo reboot
 ```
-<img width="563" height="104" alt="image" src="https://github.com/user-attachments/assets/2264d22b-3630-4a76-8197-f206245a4b86" />
+<img width="559" height="108" alt="image" src="https://github.com/user-attachments/assets/243c34d1-470f-43b3-97e4-07416c2ea102" />
 
 После перезагрузки снова заходим обратно на наш сервер, и проверяем на всякий случай, осталась ли наша новая версия используемой по умолчанию сервером во всех процессах:
 ```
-nvm alias default 26.3.0
+nvm alias default 26.14.0
 ```
-<img width="353" height="73" alt="image" src="https://github.com/user-attachments/assets/cb5133c4-b5e5-42de-88ad-e4971c62ce52" />
+<img width="361" height="71" alt="image" src="https://github.com/user-attachments/assets/fdb441eb-3980-4eaa-add4-b9870922042b" />
 
 Все отлично! Последнее, что нам осталось сделать, это снова настроить PM2 для автоматического запуска FoundryVTT при загрузке самого сервера. Мы уже делали это выше в основном руководстве, но так как мы установили новую версию NodeJS, то соответственно и PM2 нужно настроить заново. Впрочем, это всего несколько команд, погнали! Сначала устанавливаем сам PM2:
 ```
 npm install pm2 -g
 ```
-<img width="332" height="143" alt="image" src="https://github.com/user-attachments/assets/b8431fc1-b913-405a-9f9b-3afc4d3ac5fc" />
+<img width="333" height="87" alt="image" src="https://github.com/user-attachments/assets/aa824bdc-8986-4200-9ba0-6ee593893bab" />
 
 Готово! Теперь настраиваем сам автозапуск FoundryVTT при загрузках/перезагрузках нашего сервера. Уже знакомая нам команда:
 ```
 pm2 startup
 ```
-<img width="1332" height="107" alt="image" src="https://github.com/user-attachments/assets/4864a258-942b-43a1-9e77-b08a43a38308" />
+<img width="1347" height="110" alt="image" src="https://github.com/user-attachments/assets/bbde2d32-369c-4f10-94f0-65850e2ea38a" />
 
 Отлично, копируем команду, которую нам вывела наша командная строка. Должно получиться вот так:
 
-<img width="1486" height="109" alt="image" src="https://github.com/user-attachments/assets/105e3f1b-d61a-4598-a856-80eba3701824" />
+<img width="1504" height="113" alt="image" src="https://github.com/user-attachments/assets/a77452b0-2715-4165-be18-a8436ce47fee" />
 
 И нажимаем `Enter`:
 
-<img width="1918" height="883" alt="image" src="https://github.com/user-attachments/assets/de2f1f22-b9ef-44f1-b4eb-fe0c5bf72959" />
+<img width="2048" height="869" alt="image" src="https://github.com/user-attachments/assets/a83365b2-bf72-4f8c-8f6d-67ee23d8c78b" />
 
 Почти готово! Запускаем наш FoundryVTT опять же уже знакомой нам командой:
 ```
 pm2 start "node $HOME/foundryvtt/main.js --dataPath=$HOME/foundrydata" --name FoundryVTT
 ```
-<img width="1143" height="218" alt="image" src="https://github.com/user-attachments/assets/3079c9ea-c4cc-403f-ba6a-aeaf15bff876" />
+<img width="1136" height="218" alt="image" src="https://github.com/user-attachments/assets/1f5ab1c1-d4c7-41e6-9d56-b5db54589e3f" />
 
 И спустя пару секунд, проверяем, что все успешно запустилось:
 ```
 pm2 status
 ```
-<img width="1131" height="323" alt="image" src="https://github.com/user-attachments/assets/4d9f346f-1b68-4e19-8ecc-e1ae064c8764" />
+<img width="1136" height="336" alt="image" src="https://github.com/user-attachments/assets/d47fa7fe-e88a-465e-91de-01d4d1be170c" />
 
 Готово! Теперь ваш FoundryVTT работает на обновлённой версии NodeJS! Переходим по доменному адресу сервера и пользуемся =)
