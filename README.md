@@ -797,6 +797,24 @@ upstream foundry_backend {
     keepalive_timeout 60s;               # Таймаут ожидающего соединения
 }
 
+# Блок-ловушка для запросов по IP и неверным доменам
+server {
+    listen 80 default_server;
+    listen [::]:80 default_server;
+    listen 443 ssl default_server;
+    listen [::]:443 ssl default_server;
+    listen 443 quic reuseport default_server;
+    listen [::]:443 quic default_server;
+
+    server_name _; # "_" означает любое имя, не совпавшее с другими блоками
+
+    # Для HTTP (порт 80) мы просто закрываем соединение
+    return 444;
+
+    # Для HTTPS (порт 443) используем уже отклонение рукопожатия, чтобы не светить наш сертификат безопасности SSL
+    ssl_reject_handshake on; 
+}
+
 # HTTP-сервер (здесь перенаправляем все запросы на HTTPS)
 server {
     listen 80;
@@ -808,7 +826,7 @@ server {
 # HTTPS-сервер (HTTP/2 + HTTP/3)
 server {
     listen 443 ssl;
-    listen 443 quic reuseport;
+    listen 443 quic;
     listen [::]:443 ssl;
     listen [::]:443 quic;
     http2 on;                            # Включаем HTTP/2
