@@ -207,9 +207,9 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh | bash
 ```
 nvm install 26
 ```
-<img width="2559" height="163" alt="image" src="https://github.com/user-attachments/assets/80903100-950e-44d5-92d0-24669f4915ef" />
+<img width="2557" height="158" alt="image" src="https://github.com/user-attachments/assets/25ccf7be-b70d-4137-81e4-834ef1d43f8b" />
 
-Как видим, автоматически устанавливается последняя на текущий момент LTS версия Node JS, а именно `26.15.0`
+Как видим, автоматически устанавливается последняя на текущий момент LTS версия Node JS, а именно `26.15.1`
 
 Кроме того, на данном этапе лучше сразу убедиться в наличии нужной библиотеки, которая очень важна для работы компонентов Node JS. В некоторых дистрибутивах Linux она включена по умолчанию, а в некоторых нет. Поэтому на упреждение используем команду:
 ```
@@ -239,9 +239,9 @@ npm install pm2 -g
 
 Как видно из скриншота, всё успешно. Теперь давайте проверим, готова ли к работе Node JS и дополнительные модули, которые мы установили для неё (тот же PM2). Вводим команду:
 ```
-nvm alias default 26.15.0
+nvm alias default 26.15.1
 ```
-<img width="368" height="71" alt="image" src="https://github.com/user-attachments/assets/c032d1a6-a82d-4d6c-8d99-70e40ac9b2d2" />
+<img width="362" height="73" alt="image" src="https://github.com/user-attachments/assets/5cd49cf8-19e1-4ca0-8c18-2ce0cbf4212a" />
 
 Все отлично! Теперь переходим к установке самого FoundryVTT.
 
