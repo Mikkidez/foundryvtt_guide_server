@@ -195,7 +195,7 @@ sudo reboot
 Итак, ОС сервера обновлена, едем дальше. Следующий шаг - это установка Node JS, который необходим для работы FoundryVTT на системах Linux. Для начала установим nvm-менеджер, который позволяет управлять различными версиями Node JS на серверах. Для этого вводим команду:
 
 ```
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh | bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.42.0/install.sh | bash
 ```
 <img width="835" height="449" alt="image" src="https://github.com/user-attachments/assets/510c96ca-f3c7-4d37-b0e3-9a2aea11e0de" />
 
